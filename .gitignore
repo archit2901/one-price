@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.hypothesis/
+node_modules/
+web/dist/
+.env
+screenshots/
+data/
+.DS_Store
