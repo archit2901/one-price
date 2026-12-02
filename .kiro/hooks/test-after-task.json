@@ -1,0 +1,14 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "test-after-task",
+      "trigger": "PostTaskExec",
+      "description": "After a spec task finishes, run the pytest suite and fix any failures before continuing.",
+      "action": {
+        "type": "agent",
+        "prompt": "A spec task just finished. Run .venv/bin/python -m pytest -q from the repo root. If anything fails, fix it before continuing. If no tests exist yet, say so and move on."
+      }
+    }
+  ]
+}

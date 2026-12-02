@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "ghost-guardrails-check",
+      "trigger": "PostFileSave",
+      "description": "When a file under app/ghosts/ is saved, re-check the change against the ghost guardrails steering file.",
+      "matcher": "app/ghosts/",
+      "action": {
+        "type": "agent",
+        "prompt": "A ghost-shopper file was just changed. Re-read .kiro/steering/ghost-guardrails.md, check this change against every rule, and fix any violation before continuing."
+      }
+    }
+  ]
+}
